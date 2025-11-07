@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+body {
+  background-color: #e6c3f0;
+  font-family: "Montserrat", sans-serif;
+}
+.container {
+  position: relative;
+}
+.heading {
+  text-transform: uppercase;
+  text-align: center;
+  color: #2c2d3b;
+}
+.description {
+  text-align: center;
+  color: rgb(35, 30, 30);
+  font-size: 20px;
+}
+.main-emoji-box {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  margin-top: 150px;
+  border-radius: 25px;
+  border: 1px solid gray;
+  box-shadow: 0 4px 6px gray;
+}
+.emoji-picker {
+  width: fit-content;
+  height: 540px;
+  border: 1px solid #EEEEEE;
+  padding: 10px 5px;
+  border-radius: 10px;
+  position: absolute;
+  top: 130px;
+  background-color: #5D688A;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+ 
+}
+.emoji-range {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.angle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.angle-img {
+  height: 50px;
+  cursor: pointer;
+}
+.color-picker {
+  width: fit-content;
+  height: 540px;
+  border: 1px solid black;
+  padding: 10px 5px;
+  border-radius: 10px;
+  position: absolute;
+  top: 130px;
+  right: 0;
+  background-color: #3B0270;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}

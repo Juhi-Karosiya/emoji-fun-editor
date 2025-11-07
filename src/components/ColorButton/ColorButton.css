@@ -1,0 +1,8 @@
+.color {
+  height: 30px;
+  width: 30px;
+  padding: 8px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
